@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoShare | Sistema de Gestão Temporal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Efeito de Fundo: Partículas Digitais -->
+    <div class="particles" id="particles-container"></div>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <div class="logo" onclick="irParaHome()">⏳ Chrono<span>Share</span></div>
+        <nav id="nav-publica">
+            <a href="#secao-home" onclick="alternarPagina('home')">Início</a>
+            <a href="#cripto" onclick="alternarPagina('seguranca')">Segurança Quântica</a>
+            <a href="#contrato" onclick="alternarPagina('contrato')">Contrato Temporal</a>
+        </nav>
+        <button class="btn-cta" id="btn-topo-login" onclick="abrirLogin()">Acessar Terminal</button>
+    </header>
+
+    <!-- PÁGINA PÚBLICA PRINCIPAL (HOME) -->
+    <section class="hero view-section" id="secao-home">
+        <div class="badge">Projeto Conceito Autoral Único</div>
+        <h1 class="glitch-effect">O tempo não para. <br>Mas agora ele pode ser <span>compartilhado</span>.</h1>
+        <p>A primeira rede neural descentralizada do mundo onde você armazena seus minutos e saca conhecimentos instantâneos.</p>
+        <button class="btn-cta" onclick="abrirLogin()">Iniciar Sincronização</button>
+    </section>
+
+    <!-- NOVA PÁGINA: SEGURANÇA QUÂNTICA -->
+    <section class="view-section" id="secao-seguranca" style="display: none; padding: 140px 8% 60px 8%;">
+        <div class="badge">Protocolo ChronoSafe</div>
+        <h2 style="font-size: 42px; margin-bottom: 20px;">Criptografia Temporal de Ponta</h2>
+        <p style="color: var(--texto-mutado); max-width: 700px; margin-bottom: 40px; line-height: 1.6;">
+            Entenda como protegemos sua estrutura neural. O tempo transferido passa por um processo de filtragem quântica, isolando memórias afetivas e transmitindo apenas aptidão lógico-cognitiva pura.
+        </p>
+
+        <div class="dash-grid">
+            <div class="widget glow-border">
+                <div style="font-size: 32px; margin-bottom: 15px;">🛡️</div>
+                <h3>Isolamento de Memória</h3>
+                <p style="color: var(--texto-mutado); font-size: 14px; margin-top: 10px;">Suas lembranças, traumas e segredos continuam 100% trancados no seu cérebro. Apenas dados matemáticos de habilidades são convertidos.</p>
+            </div>
+            <div class="widget glow-border">
+                <div style="font-size: 32px; margin-bottom: 15px;">⛓️</div>
+                <h3>Blockchain Temporal</h3>
+                <p style="color: var(--texto-mutado); font-size: 14px; margin-top: 10px;">Cada segundo depositado gera um bloco imutável na rede Ledger. Ninguém pode roubar ou inflacionar os seus ChronoCréditos acumulados.</p>
+            </div>
+            <div class="widget glow-border">
+                <div style="font-size: 32px; margin-bottom: 15px;">⚡</div>
+                <h3>Desconexão de Emergência</h3>
+                <p style="color: var(--texto-mutado); font-size: 14px; margin-top: 10px;">Caso sua frequência cardíaca mude drasticamente, o Protocolo T-90 corta a sincronização em menos de 2 milissegundos automaticamente.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL DE LOGIN INTERATIVO COM CARREGAMENTO -->
+    <div class="login-modal" id="modal-login">
+        <div class="login-card" id="card-login-conteudo">
+            <span class="close-btn" onclick="fecharLogin()">&times;</span>
+            <h2>Acessar Rede</h2>
+            <p class="login-subtext">Use qualquer e-mail fictício para testar o sistema.</p>
+            
+            <div class="input-group">
+                <label for="login-email">Identidade Digital (E-mail)</label>
+                <input type="email" id="login-email" placeholder="usuario@chronoshare.io" value="pioneiro@chronoshare.io">
+            </div>
+            <div class="input-group">
+                <label for="login-senha">Chave Criptográfica (Senha)</label>
+                <input type="password" id="login-senha" placeholder="••••••••" value="123456">
+            </div>
+            
+            <button class="btn-cta btn-full" onclick="executarLoginComLoader()">Conectar ao Servidor</button>
+        </div>
+
+        <!-- Tela interna de carregamento hacker -->
+        <div class="loader-container" id="hacker-loader">
+            <div class="spinner"></div>
+            <p id="loader-texto">Injetando protocolo de segurança...</p>
+        </div>
+    </div>
+
+    <!-- PAINEL DO USUÁRIO (DASHBOARD) -->
+    <main class="dashboard view-section" id="secao-dashboard">
+        <div class="dash-header">
+            <div>
+                <h1>Bem-vindo ao Futuro, <span id="user-display">Pioneiro</span></h1>
+                <p class="dash-subtitle">Terminal ChronoShare ativo e criptografado.</p>
+            </div>
+            <button class="btn-cta btn-logout" onclick="fazerLogout()">Desconectar</button>
+        </div>
+
+        <div class="dash-grid">
+            <!-- WIDGET 1: CONTADOR DE MINUTOS -->
+            <section class="widget glow-border">
+                <h3>Seu Saldo Temporal Acumulado</h3>
+                <div class="cronometro" id="contador-tempo">142:58:12</div>
+                <p class="cronometro-info">▲ Minutos gerados passivamente por sincronização cerebral residual.</p>
+            </section>
+
+            <!-- WIDGET 2: MERCADO DE CONHECIMENTO -->
+            <section class="widget glow-border">
+                <h3 class="widget-title-margin">Sacar Habilidades Coletivas</h3>
+                
+                <div class="skill-item">
+                    <div>
+                        <strong>Fluência em Mandarim</strong>
+                        <p class="skill-cost">Custo: 60 minutos</p>
+                    </div>
+                    <button onclick="sacarSkill('Mandarim', 60)">Sacar</button>
+                </div>
+
+                <div class="skill-item">
+                    <div>
+                        <strong>Piano Clássico (Avançado)</strong>
+                        <p class="skill-cost">Custo: 45 minutos</p>
+                    </div>
+                    <button onclick="sacarSkill('Piano', 45)">Sacar</button>
+                </div>
+
+                <div class="skill-item">
+                    <div>
+                        <strong>Cálculo Quântico Aplicado</strong>
+                        <p class="skill-cost">Custo: 30 minutes</p>
+                    </div>
+                    <button onclick="sacarSkill('Cálculo', 30)">Sacar</button>
+                </div>
+            </section>
+
+            <!-- WIDGET 3: HISTÓRICO DE VALORIZAÇÃO -->
+            <section class="widget glow-border">
+                <h3>Valorização do Tempo Humano (2026)</h3>
+                <div class="grafico-container">
+                    <div class="barra bar-40"><span>1.0x</span></div>
+                    <div class="barra bar-55"><span>1.3x</span></div>
+                    <div class="barra bar-48"><span>1.1x</span></div>
+                    <div class="barra bar-75"><span>1.8x</span></div>
+                    <div class="barra bar-90"><span>2.4x</span></div>
+                </div>
+                <div class="eixo-x">
+                    <span>Jan</span>
+                    <span>Mar</span>
+                    <span>Mai</span>
+                    <span>Jul</span>
+                    <span>Ago</span>
+                </div>
+            </section>
+
+            <!-- WIDGET 4: CONFIGURAÇÃO DE PERFIL NEURAL -->
+            <section class="widget glow-border">
+                <h3 class="widget-title-margin">Sincronização de Perfil Neural</h3>
+                <p class="skill-cost" style="margin-bottom: 15px;">Atualize seus dados de calibração sináptica.</p>
+                
+                <div class="profile-container">
+                    <!-- Foto/Avatar Fictício -->
+                    <div class="avatar-selection">
+                        <div class="avatar-preview" id="avatar-hologram">👤</div>
+                        <button class="btn-secondary" onclick="alterarAvatar()">Mudar Matriz</button>
+                    </div>
+
+                    <!-- Campos do Formulário -->
+                    <div class="input-group" style="margin-top: 15px;">
+                        <label for="profile-name">Nome do Operador</label>
+                        <input type="text" id="profile-name" value="Pioneiro da Rede">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="profile-frequency">Frequência de Sincronização</label>
+                        <select id="profile-frequency" class="select-futurista">
+                            <option value="Ondas Alfa (8-12 Hz) - Foco">Ondas Alfa (8-12 Hz) - Foco</option>
+                            <option value="Ondas Beta (12-30 Hz) - Alerta">Ondas Beta (12-30 Hz) - Alerta</option>
+                            <option value="Ondas Theta (4-8 Hz) - Meditação">Ondas Theta (4-8 Hz) - Meditação</option>
+                        </select>
+                    </div>
+
+                    <button class="btn-cta btn-full" style="padding: 10px;" onclick="salvarPerfilNeural()">Salvar Calibração</button>
+                </div>
+            </section>
+            <!-- WIDGET 5: MINERAÇÃO TEMPORAL POR WEBCAM -->
+            <section class="widget glow-border">
+                <h3>Mineração Neural Biométrica</h3>
+                <p class="skill-cost" style="margin-bottom: 15px;">Converta sua atenção visual em ChronoCréditos usando sua Webcam.</p>
+                
+                <div class="mining-container">
+                    <!-- Área do Vídeo da Câmera -->
+                    <div class="webcam-box">
+                        <video id="webcam-stream" autoplay playsinline muted></video>
+                        <div class="scan-line" id="scanner-visual"></div>
+                        <div class="webcam-placeholder" id="webcam-text-placeholder">[ CÂMERA DESCONECTADA ]</div>
+                    </div>
+
+                    <!-- Status e Controles -->
+                    <div class="mining-status-bar">
+                        <span>Status: <strong id="mining-status" style="color: var(--texto-mutado);">Inativo</strong></span>
+                        <span id="mining-rate" style="color: #00ff66; display: none;">+0.25 min/s</span>
+                    </div>
+
+                    <button class="btn-cta btn-full" id="btn-toggle-miner" onclick="alternarMineracaoWebcam()">Ativar Link Óptico</button>
+                </div>
+            </section>
+            <!-- WIDGET 6: TRANSFERÊNCIA DE MINUTOS E QR CODE -->
+            <section class="widget glow-border">
+                <h3>Transferência P2P de Tempo</h3>
+                <p class="skill-cost" style="margin-bottom: 15px;">Envie ChronoCréditos para outras identidades digitais.</p>
+                
+                <div class="transfer-container">
+                    <div class="input-group">
+                        <label for="transfer-target">Chave da Carteira Destino</label>
+                        <input type="text" id="transfer-target" placeholder="ch-quantum-xxxxx..." value="ch-quantum-99x2b8">
+                    </div>
+                    <div class="input-group">
+                        <label for="transfer-amount">Quantidade de Minutos</label>
+                        <input type="number" id="transfer-amount" min="1" placeholder="Ex: 15">
+                    </div>
+                    
+                    <button class="btn-cta btn-full" style="padding: 10px; margin-bottom: 15px;" onclick="executarTransferenciaTempo()">Gerar Ledger de Envio</button>
+
+                    <!-- Tela do QR Code Fictício -->
+                    <div id="qrcode-box" class="qrcode-wrapper" style="display: none;">
+                        <p class="skill-cost" style="margin-bottom: 8px; color: #00ff66;">✔ Código de Transação Autenticado</p>
+                        <div class="qrcode-mock">
+                            <div class="qr-pattern"></div>
+                        </div>
+                        <span class="skill-cost" id="qr-log-text">Aguardando escaneamento...</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+<!-- NOVA PÁGINA: CONTRATO TEMPORAL E DIRETRIZES -->
+    <section class="view-section" id="secao-contrato" style="display: none; padding: 140px 8% 60px 8%;">
+        <div class="badge">Termos Legais Fictícios</div>
+        <h2 style="font-size: 42px; margin-bottom: 20px;">Contrato de Adesão de Consciência Coletiva</h2>
+        
+        <div class="contrato-box">
+            <h3>Cláusula 1: Da Cessão de Foco Residual</h3>
+            <p>Ao ativar o Link Óptico ou sincronizar em segundo plano, o operador cede voluntariamente a energia bioelétrica gerada por seu córtex pré-frontal durante momentos de tédio. A ChronoShare não se responsabiliza por bocejos ou sensação de leve distração.</p>
+            
+            <h3>Cláusula 2: Dos Riscos de Sobrecarga Cognitiva</h3>
+            <p>O saque de habilidades complexas (como cálculo quântico ou línguas orientais) injeta pacotes de dados sinápticos intensos. Recomenda-se não sacar mais de duas habilidades simultaneamente para evitar dores de cabeça conceituais ou falsas memórias de infância em locais onde você nunca esteve.</p>
+            
+            <h3>Cláusula 3: Da Imutabilidade da Propriedade</h3>
+            <p>Nenhuma inteligência artificial corporativa ou governo centralizado tem jurisdição sobre este banco de dados. Os minutos armazenados pertencem única e exclusivamente à sua identidade digital criptografada.</p>
+        </div>
+    </section>
+    <!-- RODAPÉ -->
+    <footer>
+        <p>&copy; 2026 ChronoShare Labs. Projeto fictício conceitual exclusivo de sua propriedade.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
