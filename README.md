@@ -53,4 +53,30 @@ chroshare/
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/lucaspdn](https://github.com/lucaspdn)
+   git clone [https://github.com/lucaspdn01-web/chroshare.git](https://github.com/lucaspdn01-web/chroshare.git)
+   ```
+
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd chroshare
+   ```
+
+3. **Execute no navegador:**
+   - Abra o arquivo `index.html` diretamente no seu navegador de preferência (Chrome, Edge, Firefox) **ou** utilize a extensão **Live Server** no VS Code.
+   - *Nota:* Para testar o módulo de **Mineração Neural Biométrica**, permita o acesso à webcam quando solicitado pelo navegador (funciona em `localhost` ou `HTTPS`).
+
+---
+
+## 👨‍💻 Sobre o Autor
+
+### Apresentação Profissional
+Meu nome é **Lucas Pinto do Nascimento** e atualmente curso **Análise e Desenvolvimento de Sistemas** na Universidade Positivo (Curitiba/PR). Minha trajetória profissional começou nas áreas de atendimento ao cliente, logística e alimentação, experiências que contribuíram diretamente para o desenvolvimento de habilidades como **comunicação, organização, trabalho em equipe e resolução de problemas**.
+
+Atuei como atendente de telemarketing ativo e receptivo em uma empresa terceirizada de um banco, prestando suporte aos clientes. Também trabalhei como estoquista em empresa e em restaurante, sendo responsável pelo controle de estoque e organização de alimentos resfriados. Além disso, desempenhei a função de atendente balconista, realizando atendimento ao público, operação de caixa e preparação de alimentos rápidos.
+
+Atualmente direciono minha carreira para a área de **Tecnologia da Informação**, buscando aplicar minha capacidade de aprendizado, dedicação e comprometimento no desenvolvimento de soluções tecnológicas. Meu objetivo é adquirir experiência prática, ampliar meus conhecimentos e crescer profissionalmente como desenvolvedor de software.
+
+### 🎯 Objetivo Profissional
+> Atuar na área de **Desenvolvimento de Software** ou **Tecnologia da Informação**, contribuindo para projetos inovadores, adquirindo experiência prática e evoluindo continuamente como profissional.
+
+- **GitHub:** [@lucaspdn01-web](https://github.com/lucaspdn01-web)
