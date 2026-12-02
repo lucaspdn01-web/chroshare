@@ -53,22 +53,4 @@ chroshare/
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/lucaspdn01-web/chroshare.git](https://github.com/lucaspdn01-web/chroshare.git)
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd chroshare
-   ```
-
-3. **Execute no navegador:**
-   - Abra o arquivo `index.html` diretamente no seu navegador de preferência (Chrome, Edge, Firefox) **ou** utilize a extensão **Live Server** no VS Code.
-   - *Nota:* Para testar o módulo de **Mineração Neural Biométrica**, permita o acesso à webcam quando solicitado pelo navegador (funciona em `localhost` ou `HTTPS`).
-
----
-
-## 👨‍💻 Autor
-Desenvolvido por **Lucas Pinto do Nascimento**  
-Estudante de Análise e Desenvolvimento de Sistemas — Universidade Positivo (Curitiba/PR)
-
-- **GitHub:** [@lucaspdn01-web](https://github.com/lucaspdn01-web)
+   git clone [https://github.com/lucaspdn](https://github.com/lucaspdn)
